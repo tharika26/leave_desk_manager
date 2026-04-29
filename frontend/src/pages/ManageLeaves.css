@@ -1,0 +1,127 @@
+.manage-leaves-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  animation: slideInUp 0.5s ease-out;
+}
+
+.manage-leaves-container h1 {
+  color: var(--primary);
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.no-pending {
+  text-align: center;
+  color: var(--text-light);
+  padding: 3rem 2rem;
+  background: var(--secondary);
+  border-radius: 0.75rem;
+  border: 1px solid var(--border);
+  font-size: 1rem;
+}
+
+.pending-leaves {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  animation: fadeIn 0.7s ease-out 0.2s both;
+}
+
+.leave-review {
+  background: var(--secondary);
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border);
+  transition: all 0.3s ease;
+  animation: slideInUp 0.4s ease-out backwards;
+}
+
+.leave-review:nth-child(1) { animation-delay: 0.1s; }
+.leave-review:nth-child(2) { animation-delay: 0.2s; }
+.leave-review:nth-child(3) { animation-delay: 0.3s; }
+
+.leave-review:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-4px);
+}
+
+.review-section {
+  padding: 2rem;
+  background: var(--bg-light);
+  border-top: 1px solid var(--border);
+}
+
+.review-section textarea {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  font-family: inherit;
+  resize: vertical;
+  min-height: 110px;
+  margin-bottom: 1.5rem;
+  background-color: var(--secondary);
+  color: var(--text);
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.review-section textarea::placeholder {
+  color: var(--text-light);
+}
+
+.review-section textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.action-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-approve,
+.btn-reject {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  flex: 1;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.btn-approve {
+  background-color: var(--success);
+  color: white;
+}
+
+.btn-approve:hover {
+  background-color: #059669;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+}
+
+.btn-reject {
+  background-color: var(--danger);
+  color: white;
+}
+
+.btn-reject:hover {
+  background-color: #dc2626;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.2);
+}
+
+.loading {
+  text-align: center;
+  padding: 2rem;
+  color: var(--text-light);
+}

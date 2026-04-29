@@ -1,0 +1,133 @@
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+  padding: 1rem;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.auth-card {
+  background: var(--secondary);
+  padding: 3rem 2.5rem;
+  border-radius: 0.75rem;
+  box-shadow: var(--shadow-lg);
+  width: 100%;
+  max-width: 420px;
+  animation: slideInUp 0.5s ease-out;
+  border: 1px solid var(--border);
+}
+
+.auth-card h1 {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  color: var(--primary);
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.auth-card input,
+.auth-card select {
+  padding: 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  font-size: 0.95rem;
+  font-family: inherit;
+  background-color: var(--bg-light);
+  color: var(--text);
+  transition: all 0.3s ease;
+}
+
+.auth-card input::placeholder {
+  color: var(--text-light);
+}
+
+.auth-card input:focus,
+.auth-card select:focus {
+  outline: none;
+  border-color: var(--accent);
+  background-color: var(--secondary);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.auth-card button {
+  padding: 0.9rem;
+  background-color: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.auth-card button:hover:not(:disabled) {
+  background-color: var(--accent-light);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+}
+
+.auth-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-card p {
+  text-align: center;
+  color: var(--text-light);
+  margin: 1.5rem 0 0 0;
+  font-size: 0.95rem;
+}
+
+.auth-card a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.auth-card a:hover {
+  color: var(--accent-light);
+}
+
+.error-message {
+  background-color: #fee2e2;
+  color: #991b1b;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  border-left: 4px solid #dc2626;
+  animation: slideInDown 0.3s ease-out;
+  font-weight: 500;
+}
+
+.demo-credentials {
+  background-color: var(--bg-light);
+  padding: 1.2rem;
+  border-radius: 0.5rem;
+  margin-top: 1.5rem;
+  border: 1px solid var(--border);
+  animation: fadeIn 0.6s ease-out 0.3s both;
+}
+
+.demo-credentials p {
+  margin: 0.5rem 0;
+  text-align: left;
+  font-size: 0.85rem;
+  color: var(--text-light);
+}
+
+.demo-credentials strong {
+  color: var(--primary);
+  font-weight: 600;
+}

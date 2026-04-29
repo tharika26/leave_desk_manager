@@ -1,0 +1,112 @@
+.leave-card {
+  background: var(--secondary);
+  border-left: 3px solid var(--accent);
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  animation: slideInUp 0.4s ease-out;
+}
+
+.leave-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+}
+
+.leave-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.2rem;
+}
+
+.leave-status {
+  padding: 0.4rem 0.9rem;
+  border-radius: 0.4rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.leave-status.pending {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.leave-status.approved {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.leave-status.rejected {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.leave-status.cancelled {
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+.leave-type {
+  background-color: var(--accent);
+  color: white;
+  padding: 0.4rem 0.9rem;
+  border-radius: 0.4rem;
+  font-weight: 600;
+  text-transform: capitalize;
+  font-size: 0.85rem;
+}
+
+.leave-body p {
+  margin: 0.7rem 0;
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+.leave-body strong {
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.leave-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.btn {
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.btn-approve {
+  background-color: var(--success);
+  color: white;
+}
+
+.btn-approve:hover {
+  background-color: #059669;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+}
+
+.btn-reject {
+  background-color: var(--danger);
+  color: white;
+}
+
+.btn-reject:hover {
+  background-color: #dc2626;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.2);
+}
